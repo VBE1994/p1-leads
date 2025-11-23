@@ -1,0 +1,9 @@
+body {
+  font-family: sans-serif;
+  max-width: 800px;
+  margin: 2rem auto;
+}
+button {
+  padding: 10px 16px;
+  margin-top: 1rem;
+}
